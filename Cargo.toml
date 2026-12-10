@@ -4,7 +4,7 @@ members = ["crates/*", "examples/*"]
 
 [workspace.package]
 version = "0.11.0"
-rust-version = "1.96.0"
+rust-version = "1.97.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 homepage = "https://github.com/urholaukkarinen/transform-gizmo"
@@ -28,28 +28,29 @@ ahash = "0.8"
 enumset = "1.1"
 bytemuck = "1.23"
 uuid = "1.17"
-bevy = { version = "0.19", features = ["bevy_dev_tools"] }
+bevy = { version = "0.20", features = ["bevy_dev_tools", "render_dev_tools"] }
 
-bevy_app = { version = "0.19", default-features = false }
-bevy_core_pipeline = { version = "0.19", default-features = false }
-bevy_reflect = { version = "0.19", default-features = false }
-bevy_math = { version = "0.19", features = ["mint"], default-features = false }
-bevy_mesh = { version = "0.19", default-features = false }
-bevy_camera = { version = "0.19", default-features = false }
-bevy_shader = { version = "0.19", default-features = false }
-bevy_render = { version = "0.19", default-features = false }
-bevy_input = { version = "0.19", default-features = false }
-bevy_asset = { version = "0.19", default-features = false }
-bevy_utils = { version = "0.19", default-features = false }
-bevy_platform = { version = "0.19", default-features = false }
-bevy_pbr = { version = "0.19", default-features = false }
-bevy_ecs = { version = "0.19", default-features = false }
-bevy_log = { version = "0.19", default-features = false }
-bevy_window = { version = "0.19", default-features = false }
-bevy_transform = { version = "0.19", default-features = false }
-bevy_derive = { version = "0.19", default-features = false }
-bevy_image = { version = "0.19", default-features = false }
-bevy_picking = { version = "0.19", default-features = false }
+bevy_app = { version = "0.20", default-features = false }
+bevy_core_pipeline = { version = "0.20", default-features = false }
+bevy_reflect = { version = "0.20", default-features = false }
+bevy_math = { version = "0.20", features = ["mint"], default-features = false }
+bevy_mesh = { version = "0.20", default-features = false }
+bevy_camera = { version = "0.20", default-features = false }
+bevy_shader = { version = "0.20", default-features = false }
+bevy_render = { version = "0.20", default-features = false }
+bevy_extract = { version = "0.20", default-features = false }
+bevy_input = { version = "0.20", default-features = false }
+bevy_asset = { version = "0.20", default-features = false }
+bevy_utils = { version = "0.20", default-features = false }
+bevy_platform = { version = "0.20", default-features = false }
+bevy_pbr = { version = "0.20", default-features = false }
+bevy_ecs = { version = "0.20", default-features = false }
+bevy_log = { version = "0.20", default-features = false }
+bevy_window = { version = "0.20", default-features = false }
+bevy_transform = { version = "0.20", default-features = false }
+bevy_derive = { version = "0.20", default-features = false }
+bevy_image = { version = "0.20", default-features = false }
+bevy_picking = { version = "0.20", default-features = false }
 
 [profile.release]
 opt-level = "s"

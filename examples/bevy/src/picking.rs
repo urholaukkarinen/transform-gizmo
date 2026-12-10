@@ -1,7 +1,7 @@
 use bevy::{
     picking::{
         PickingSettings,
-        pointer::{PointerInteraction, PointerPress},
+        pointer::{PointerInteraction, PointerPressState},
     },
     prelude::*,
 };
@@ -67,7 +67,7 @@ pub fn update_picking(
 }
 
 pub fn manage_selection(
-    pointers: Query<&PointerInteraction, Changed<PointerPress>>,
+    pointers: Query<&PointerInteraction, Changed<PointerPressState>>,
     mouse: Res<ButtonInput<MouseButton>>,
     keys: Res<ButtonInput<KeyCode>>,
     mut pick_selection: Query<&mut PickSelection>,

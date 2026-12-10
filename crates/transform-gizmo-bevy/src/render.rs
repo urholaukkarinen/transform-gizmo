@@ -96,6 +96,7 @@ pub(crate) struct DrawDataHandles {
     ExtractComponent,
     Hash,
 )]
+#[extract_app(RenderApp)]
 #[reflect(Component)]
 pub(crate) struct GizmoDrawDataHandle(pub(crate) Handle<GizmoDrawData>);
 
@@ -120,7 +121,7 @@ fn extract_gizmo_data(mut commands: Commands, handles: Extract<Res<DrawDataHandl
     let handle_refs = handles.handles.values().cloned().collect::<HashSet<_>>();
 
     for handle in handle_refs {
-        commands.spawn((handle, TemporaryRenderEntity));
+        commands.spawn((handle, TemporaryRenderEntity::default()));
     }
 }
 
@@ -260,6 +261,7 @@ impl SpecializedRenderPipeline for TransformGizmoPipeline {
                 shader: GIZMO_SHADER_HANDLE,
                 entry_point: Some("vertex".into()),
                 shader_defs: shader_defs.clone(),
+                constants: Vec::new(),
                 buffers: vec![
                     VertexBufferLayout {
                         array_stride: VertexFormat::Float32x2.size(),
@@ -284,6 +286,7 @@ impl SpecializedRenderPipeline for TransformGizmoPipeline {
             fragment: Some(FragmentState {
                 shader: GIZMO_SHADER_HANDLE,
                 shader_defs,
+                constants: Vec::new(),
                 entry_point: Some("fragment".into()),
                 targets: vec![Some(ColorTargetState {
                     format,
