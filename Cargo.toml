@@ -16,11 +16,11 @@ transform-gizmo = { version = "0.11.0", path = "crates/transform-gizmo" }
 transform-gizmo-egui = { version = "0.11.0", path = "crates/transform-gizmo-egui" }
 transform-gizmo-bevy = { version = "0.11.0", path = "crates/transform-gizmo-bevy" }
 
-egui = "0.36"
-eframe = "0.36"
-emath = "0.36"
-epaint = "0.36"
-ecolor = "0.36"
+egui = "0.38"
+eframe = "0.38"
+emath = "0.38"
+epaint = "0.38"
+ecolor = "0.38"
 glam = { version = "0.32", features = ["mint"] }
 mint = "0.5"
 enum_dispatch = "0.3"
